@@ -1,0 +1,13 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "DocWay",
+    "description": "",
+    "home_page_url": "https://myusername.github.io/docway",
+    "feed_url": "https://myusername.github.io/docway/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "123"
+    },
+    "items": [
+    ]
+}

@@ -1,1 +1,0 @@
-# adv-shumskiy-ua.github.io

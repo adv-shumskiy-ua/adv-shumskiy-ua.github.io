@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1899" height="451" viewBox="81 115 1899 451" role="img" aria-labelledby="title desc" shape-rendering="geometricPrecision">
+  <title id="title">DocWay</title>
+  <desc id="desc">DocWay logo with manually refined geometric outlines, smooth circular and elliptical curves, and a transparent background. All lettering is vector geometry.</desc>
+  <g fill="#162C35" fill-rule="nonzero">
+    <path id="mark-upper" d="M 159 130 H 318 V 230 A 36 36 0 0 0 354 266 H 440.419105 A 21.580895 21.580895 0 0 1 462 287.580895 C 462 315.965517 406 323 348 333 C 232 353 142 379 91 508 V 198 A 68 68 0 0 1 159 130 Z"/>
+    <path id="letter-D" d="M 548 219 H 657 C 738 219 792 269 792 351 C 792 433 738 483 657 483 H 548 Z M 615 273 V 428 H 651.5 C 700.6 428 724.3 388.31 724.3 350.5 C 724.3 312.69 700.6 273 651.5 273 H 615 Z"/>
+    <path id="letter-o" d="M 905.5 273 A 108.5 106.5 0 1 1 905.5 486 A 108.5 106.5 0 1 1 905.5 273 Z M 906 327 A 47 53 0 1 0 906 433 A 47 53 0 1 0 906 327 Z"/>
+    <path id="letter-c" d="M 1206.255 306.867 A 107 106.5 0 1 0 1212.317 445.068 L 1182.415 410.020 A 54.5 53 0 1 1 1179.854 346.646 Z"/>
+  </g>
+  <g fill="#9A7D48" fill-rule="nonzero">
+    <path id="mark-fold" d="M 335 123 L 461 249 H 354 A 19 19 0 0 1 335 230 V 123 Z"/>
+    <path id="mark-lower" d="M 199 538 C 231 450 278 403 350 377 C 386 364 438 352.729167 462 331 V 490 A 48 48 0 0 1 414 538 H 199 Z"/>
+    <path id="letter-W" d="M 1200 216 H 1266 L 1306 398 L 1359 216 H 1415 L 1467 399 L 1518 216 H 1583 L 1499 483 H 1433 L 1386 318 L 1334 483 H 1272 Z"/>
+    <path id="letter-a" fill-rule="evenodd" d="M 1619 486 C 1581 486 1558 460 1558 423 C 1558 377 1595 355 1668 355 H 1691 V 351 C 1691 333 1677 323 1653 323 C 1632 323 1612 330 1592 340 L 1572 300 C 1594 283 1626 273 1658 273 C 1718 273 1752 299 1752 348 V 483 H 1691 V 459 C 1674 477 1650 486 1619 486 Z M 1643 440 C 1671 440 1691 425 1691 404 V 394 H 1667 C 1636 394 1620 403 1620 418 C 1620 432 1628 440 1643 440 Z"/>
+    <path id="letter-y" d="M 1748 276 H 1814 L 1859 405 L 1907 276 H 1970 L 1873 511 C 1860.617 541 1837 558 1803 558 C 1785 558 1769 553 1753 545 L 1769 504 C 1777 507 1786 509 1795 509 C 1808 509 1817 501.5 1826 479 Z"/>
+  </g>
+</svg>
