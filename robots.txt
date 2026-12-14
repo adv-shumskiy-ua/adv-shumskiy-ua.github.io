@@ -1,3 +1,2 @@
 User-agent: *
-Disallow:
-Sitemap: https://docway.com.ua/sitemap.xml
+Disallow: /

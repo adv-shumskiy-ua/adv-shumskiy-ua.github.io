@@ -80,7 +80,7 @@
       serviceSelect.dispatchEvent(new Event('change', { bubbles: true }));
     }
     $$('[data-prefill]').forEach(link => link.addEventListener('click', () => {
-      serviceSelect.value = link.dataset.prefill;
+      serviceSelect.value = [...serviceSelect.options].some(option => option.value === link.dataset.prefill) ? link.dataset.prefill : 'consultation';
       serviceSelect.dispatchEvent(new Event('input', { bubbles: true }));
       serviceSelect.dispatchEvent(new Event('change', { bubbles: true }));
     }));

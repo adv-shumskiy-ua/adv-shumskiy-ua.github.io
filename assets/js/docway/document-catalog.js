@@ -15,6 +15,11 @@
       initialDesktopOnly: node.hasAttribute('data-document-initial-desktop-only')
     }));
     if (!controls || !status || !empty || !more || !filters.length) return;
+    // Counts are computed from the editable repeater, never hard-coded.
+    filters.forEach(button => {
+      const node=button.querySelector('.document-filter-count');
+      if (node) node.textContent=String(cards.filter(c => c.group===button.dataset.documentFilter).length);
+    });
 
     const collapsedLabel = more.textContent.trim() || 'Переглянути всі категорії';
     const configuredLimit = Number.parseInt(root.dataset.initialLimit, 10);
