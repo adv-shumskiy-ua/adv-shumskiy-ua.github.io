@@ -1,0 +1,101 @@
+{
+  "author": null,
+  "body": "<p>dfgdfgdfgfdg</p>",
+  "breadcrumbs": [
+    {
+      "name": "Головна",
+      "url": "https://docway.com.ua/"
+    },
+    {
+      "name": "dfdfg",
+      "url": "https://docway.com.ua/dfdfg/"
+    }
+  ],
+  "canonical": "https://docway.com.ua/dfdfg/",
+  "category_id": null,
+  "citations": [],
+  "cover": "",
+  "date_modified": "2026-12-21T13:53:07.345116+02:00",
+  "date_published": "2026-12-21T13:53:07.345116+02:00",
+  "description": "",
+  "id": 1,
+  "json_ld": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@id": "https://docway.com.ua/#article-1",
+        "@type": "Article",
+        "dateModified": "2026-12-21T13:53:07.345116+02:00",
+        "datePublished": "2026-12-21T13:53:07.345116+02:00",
+        "headline": "dfdfg",
+        "inLanguage": "uk-UA",
+        "mainEntityOfPage": {
+          "@id": "https://docway.com.ua/#page-1"
+        },
+        "timeRequired": "PT1M",
+        "url": "https://docway.com.ua/dfdfg/",
+        "wordCount": 1
+      },
+      {
+        "@id": "https://docway.com.ua/#page-1",
+        "@type": "WebPage",
+        "breadcrumb": {
+          "@id": "https://docway.com.ua/#breadcrumbs-1"
+        },
+        "dateModified": "2026-12-21T13:53:07.345116+02:00",
+        "datePublished": "2026-12-21T13:53:07.345116+02:00",
+        "inLanguage": "uk-UA",
+        "mainEntity": {
+          "@id": "https://docway.com.ua/#article-1"
+        },
+        "name": "dfdfg",
+        "url": "https://docway.com.ua/dfdfg/"
+      },
+      {
+        "@id": "https://docway.com.ua/#breadcrumbs-1",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "item": "https://docway.com.ua/",
+            "name": "Головна",
+            "position": 1
+          },
+          {
+            "@type": "ListItem",
+            "item": "https://docway.com.ua/dfdfg/",
+            "name": "dfdfg",
+            "position": 2
+          }
+        ]
+      }
+    ]
+  },
+  "keyword": "",
+  "keywords": [],
+  "lang": "uk-UA",
+  "last_reviewed": "",
+  "lastmod": "2026-12-21T13:53:07.345116+02:00",
+  "og": {
+    "description": "",
+    "image": "",
+    "title": "dfdfg",
+    "type": "article",
+    "url": "https://docway.com.ua/dfdfg/"
+  },
+  "pillar": false,
+  "pinned": false,
+  "related": [],
+  "reviewer": null,
+  "robots": "index, follow",
+  "seo_title": "",
+  "show_reading_progress": true,
+  "show_share_buttons": true,
+  "show_sources": false,
+  "show_toc": false,
+  "slug": "dfdfg",
+  "time_required": "PT1M",
+  "title": "dfdfg",
+  "toc": [],
+  "word_count": 1
+}
